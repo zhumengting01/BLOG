@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1600 1040" role="img" aria-labelledby="title desc">
+  <title id="title">GEO 材料补充建议节选</title>
+  <desc id="desc">匿名化的材料诊断表示例，包含字段、现有填写内容摘要、现有不足和建议补写方向。</desc>
+  <rect width="1600" height="1040" fill="#f7f8fa"/>
+  <rect x="48" y="40" width="1504" height="952" rx="14" fill="#ffffff" stroke="#dfe3e8"/>
+  <text x="88" y="108" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="34" font-weight="700" fill="#182230">企业产品画像内容补充建议（节选）</text>
+  <text x="88" y="152" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="21" fill="#5c6773">按字段诊断客户已有材料，并给出可执行的补写方向</text>
+  <rect x="80" y="190" width="1440" height="72" fill="#eaf0f6"/>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#243447">
+    <text x="104" y="234">字段</text><text x="350" y="234">现有填写内容摘要</text><text x="770" y="234">现有不足</text><text x="1080" y="234">建议补写方向</text>
+  </g>
+  <g stroke="#dfe3e8" stroke-width="2" fill="none">
+    <rect x="80" y="190" width="1440" height="752"/>
+    <path d="M320 190V942M740 190V942M1050 190V942M80 262H1520M80 494H1520M80 718H1520"/>
+  </g>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="22" fill="#344250">
+    <text x="104" y="310" font-weight="700">公司业务与</text><text x="104" y="344" font-weight="700">产品/服务总述</text>
+    <text x="350" y="308">列出多类输送带、同步带</text><text x="350" y="342">及分切、打孔、焊接等</text><text x="350" y="376">加工服务</text>
+    <text x="770" y="308">产品名称较全，但未说明</text><text x="770" y="342">对应设备、应用行业与</text><text x="770" y="376">服务方式</text>
+    <text x="1080" y="308">按业务模块整理，补充</text><text x="1080" y="342">产品用途、适用场景、</text><text x="1080" y="376">加工方式和解决的问题</text>
+    <text x="104" y="548" font-weight="700">品牌故事</text>
+    <text x="350" y="548">当前未填写</text>
+    <text x="770" y="548">缺少企业发展与能力积累</text><text x="770" y="582">的基础背景</text>
+    <text x="1080" y="548">从创立背景、发展节点、</text><text x="1080" y="582">能力沉淀和当前定位补充</text>
+    <text x="104" y="770" font-weight="700">用户痛点</text>
+    <text x="350" y="770">已列出跑偏、打滑、</text><text x="350" y="804">清洗困难、开裂等现象</text>
+    <text x="770" y="770">没有区分发生场景、</text><text x="770" y="804">生产影响和客户关注点</text>
+    <text x="1080" y="770">补充“场景—现象—影响—</text><text x="1080" y="804">选型或服务建议”</text>
+  </g>
+  <text x="88" y="974" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="18" fill="#788491">已做匿名化处理：仅保留材料诊断结构与可用于说明工作流程的内容。</text>
+</svg>

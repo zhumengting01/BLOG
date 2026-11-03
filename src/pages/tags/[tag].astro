@@ -21,7 +21,7 @@ const tagPosts = getPostsByTag(posts, tag);
 const resultPosts = sortPostsByDate(tagPosts);
 ---
 
-<IndexPage title={tag}>
+<IndexPage title={`标签：${tag}`}>
   <SearchTitle label={tag}/>
   <ul class="text-skin-base">
     {

@@ -25,8 +25,18 @@ import getUrl from '@/utils/getUrl';
     gap: 2rem;
     align-items: end;
     margin: 0 0 2.5rem;
-    padding: 2rem 0 2.25rem;
-    border-bottom: 2px solid rgb(var(--color-border));
+    padding: 2rem 0 0;
+    position: relative;
+  }
+
+  .home-intro::after {
+    position: absolute;
+    right: 0;
+    bottom: -12px;
+    left: 0;
+    height: 2px;
+    content: '';
+    background: rgb(var(--color-border));
   }
 
   .home-intro__kicker {
@@ -53,7 +63,7 @@ import getUrl from '@/utils/getUrl';
     color: rgb(var(--color-text-dodge));
   }
 
-  .home-intro__actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.4rem; }
+  .home-intro__actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: .8rem; }
   .home-intro__actions a { padding: .55rem .9rem; border-radius: .35rem; line-height: 1.5; }
   .home-intro__primary { color: rgb(var(--color-fill-secondary)); background: rgb(var(--color-text)); }
   .home-intro__primary:hover { background: rgb(var(--color-text-active)); }
