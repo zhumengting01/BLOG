@@ -8,7 +8,7 @@ const blog = defineCollection({
     title: z.string(),
     description: z.string().optional().nullable(),
     date: z.date(),
-    tags: z.array(z.string()).or(z.string()).optional().nullable(),
+    tags: z.array(z.string()).max(3, '每篇文章最多 3 个标签').or(z.string()).optional().nullable(),
     category: z.array(z.string()).or(z.string()).default('uncategorized').nullable(),
     sticky: z.number().default(0).nullable(),
     mathjax: z.boolean().default(false).nullable(),

@@ -9,8 +9,7 @@ import getUrl from '@/utils/getUrl';
     <h1 id="home-intro-title">把复杂的技术与内容工作，讲成可以继续行动的下一步。</h1>
     <p class="home-intro__description">这里记录 AI、前端实践与 GEO 内容体系：从理解问题，到做出更稳的选择。</p>
     <div class="home-intro__actions">
-      <a class="home-intro__primary" href={getUrl('/tags/GEO')}>从 GEO 系列开始读</a>
-      <a class="home-intro__secondary" href={getUrl('/archive/1')}>浏览全部文章</a>
+      <a class="home-intro__primary" href={getUrl('/archive/1')}>浏览全部文章</a>
     </div>
   </div>
   <div class="home-intro__mark" aria-hidden="true">
@@ -58,9 +57,6 @@ import getUrl from '@/utils/getUrl';
   .home-intro__actions a { padding: .55rem .9rem; border-radius: .35rem; line-height: 1.5; }
   .home-intro__primary { color: rgb(var(--color-fill-secondary)); background: rgb(var(--color-text)); }
   .home-intro__primary:hover { background: rgb(var(--color-text-active)); }
-  .home-intro__secondary { border: 1px solid rgb(var(--color-border)); }
-  .home-intro__secondary:hover { color: rgb(var(--color-text-active)); border-color: rgb(var(--color-text-active)); }
-
   .home-intro__mark { display: flex; flex-direction: column; align-items: flex-end; color: rgb(var(--color-border)); }
   .home-intro__mark span { font-family: ui-serif, Georgia, serif; font-size: 7rem; font-weight: 700; line-height: .72; }
   .home-intro__mark small { max-width: 10rem; margin-top: .8rem; color: rgb(var(--color-text-dodge)); text-align: right; }
